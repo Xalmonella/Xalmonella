@@ -35,11 +35,11 @@ Saat ini saya mengerjakan **PasarKita**, aplikasi modulith Spring Boot dengan Po
 | --- | --- | --- |
 | [DiscordRPC](https://github.com/Xalmonella/DiscordRPC) | Lirik Spotify yang tampil sebagai status Discord | TypeScript, Electron |
 | [Report-DSL](https://github.com/Xalmonella/Report-DSL) | Bahasa khusus untuk pelaporan dan audit keuangan | Python |
-| [Pengembangan-Web_3B_Aul_Hizba_Salman](https://github.com/Xalmonella/Pengembangan-Web_3B_Aul_Hizba_Salman) | PasarKita: modulith Spring Boot, migrasi Flyway, metrik dan tracing | Java 25, Spring Boot 3.5, PostgreSQL |
-| [Arduino-Desktop-Spotify-and-Screen-Monitoring](https://github.com/Xalmonella/Arduino-Desktop-Spotify-and-Screen-Monitoring) | Monitor layar dan Spotify lewat Arduino | C++ |
 | [Tugas-Besar-2048](https://github.com/Xalmonella/Tugas-Besar-2048) | Implementasi game 2048 di terminal | C |
+| [Arduino-Desktop-Spotify-and-Screen-Monitoring](https://github.com/Xalmonella/Arduino-Desktop-Spotify-and-Screen-Monitoring) | Monitor layar dan Spotify lewat Arduino | C++ |
+| [Single-Linked](https://github.com/Xalmonella/Single-Linked) | Implementasi singly linked list | C |
 
-[Dan 15 repository lainnya](https://github.com/Xalmonella?tab=repositories).
+[Lihat semua repository](https://github.com/Xalmonella?tab=repositories).
 
 ## Sertifikat
 
